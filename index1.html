@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div  class="player" id="player1">
+            <h1 class="h1">Doreamon</h1>
+            <img src="./Doreamon.png">
+            <p>Player1 (O)</p>
+            <div class="winner">
+                <h3>Total Wins: </h3>
+                <h3 id="wins-calculator-player1" class="wins"></h3>
+            </div>
+        </div>
+        <div class="container">
+            <h1>Tic Tac Toe</h1>
+            <div class="board">
+                <div class="cell" id="0"></div>
+                <div class="cell" id="1"></div>
+                <div class="cell" id="2"></div>
+                <div class="cell" id="3"></div>
+                <div class="cell" id="4"></div>
+                <div class="cell" id="5"></div>
+                <div class="cell" id="6"></div>
+                <div class="cell" id="7"></div>
+                <div class="cell" id="8"></div>
+            </div>
+            <button id="restartButton">Restart Game</button>
+            <p class="winning-message" id="winning-message"></p>
+        </div>
+        <div class="player" id="player2">
+            <h1 class="h1">Ninja Hattori</h1>
+            <img src="./image.png" alt="" height="300px">
+            <p>Player2 (X)</p>
+            <div class="winner">
+                <h3>Total Wins: </h3>
+                <h3 id="wins-calculator-player2" class="wins"></h3>
+            </div>
+        </div>
+    </div>
+    <script src="logic.js"></script>
+</body>
+</html>
